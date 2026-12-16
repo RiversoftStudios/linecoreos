@@ -1,8 +1,8 @@
 {
     "registeredrepos": {
         "linecoreos": {
-            "root": "https://riversoftstudios.github.io/linecoreos/repo/linecoreos/default/",
-            "manifest": "https://riversoftstudios.github.io/linecoreos/repo/linecoreos/default/manifest.json"
+            "root": "https://linecore.riversoft.ca/repo/linecoreos/default/",
+            "manifest": "https://linecore.riversoft.ca/repo/linecoreos/default/manifest.json"
         }
     }
 }
